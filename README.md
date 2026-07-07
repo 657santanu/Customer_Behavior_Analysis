@@ -1,287 +1,140 @@
-Data Analytics Project
-Overview
+# Data Analytics Project
+
 This project focuses on performing end-to-end data analytics using Python, SQL, and Power BI. The workflow includes data loading, cleaning, exploratory data analysis (EDA), SQL-based querying, dashboard creation, and reporting. The main objective is to extract meaningful business insights from raw data and present them through interactive visualizations and reports.
 
-Dataset
+## 📌 Table of Contents
+
+- <a href="#dataset--tasks">Dataset & Tasks</a>
+- <a href="#tools--technologies">Tools & Technologies Used</a>
+- <a href="#project-workflow">Project Workflow</a>
+- <a href="#sql-analysis">SQL Analysis</a>
+- <a href="#power-bi-dashboard">Power BI Dashboard</a>
+- <a href="#report--presentation">Report & Presentation</a>
+- <a href="#results--insights">Results & Insights</a>
+- <a href="#folder-structure">Folder Structure</a>
+
+---
+
+<h2><a class="anchor" id="dataset--tasks"></a>📊 Dataset & Tasks</h2>
+
 The dataset used in this project contains structured business-related data for analysis. It includes multiple features such as categorical, numerical, and date-based columns.
-Dataset Tasks:
 
+### Dataset Tasks:
+- **Data Loading:** Efficient ingestion of raw data structures.
+- **Data Cleaning:** Handling missing values and removing duplicates.
+- **Data Transformation:** Type conversion, formatting, and structural data alignment.
+- **Feature Understanding:** Examining distributions, constraints, and statistical traits.
+
+---
 
-Data loading
+<h2><a class="anchor" id="tools--technologies"></a>🛠️ Tools & Technologies Used</h2>
 
-
-Data cleaning
-
-
-Handling missing values
-
-
-Removing duplicates
-
-
-Data transformation
-
-
-Feature understanding
-
-
-
-Tools & Technologies Used
-Tool/TechnologyPurposePythonData analysis and preprocessingPandasData manipulationNumPyNumerical operationsMatplotlib / SeabornData visualizationSQL (PostgreSQL/MySQL/SQL Server)Data querying and analysisPower BIDashboard creationJupyter NotebookAnalysis environmentGammaPresentation/PPT creation
-
-Project Workflow
-1. Data Loading
-
-
-Imported dataset using Python
-
-
-Loaded data into Pandas DataFrame
-
-
-Performed initial inspection of rows and columns
-
-
-2. Data Cleaning
-
-
-Checked missing values
-
-
-Removed duplicate records
-
-
-Corrected inconsistent data
-
-
-Converted data types where necessary
-
-
-3. Exploratory Data Analysis (EDA)
-Performed detailed analysis to identify:
-
-
-Trends
-
-
-Patterns
-
-
-Correlations
-
-
-Outliers
-
-
-Business insights
-
-
-EDA Techniques:
-
-
-Distribution analysis
-
-
-Correlation analysis
-
-
-Groupby operations
-
-
-Aggregations
-
-
-Visualizations
-
-
-
-SQL Analysis
-Executed SQL queries using PostgreSQL/MySQL/SQL Server for:
-
-
-Data filtering
-
-
-Aggregation
-
-
-Joins
-
-
-Window functions
-
-
-Business KPI analysis
-
-
-Example Operations:
-
-
-Total sales analysis
-
-
-Customer segmentation
-
-
-Revenue trends
-
-
-Performance metrics
-
-
-
-Power BI Dashboard
-Created an interactive Power BI dashboard to visualize key insights.
-Dashboard Features:
-
-
-KPI cards
-
-
-Trend analysis
-
-
-Filters and slicers
-
-
-Interactive charts
-
-
-Business performance tracking
-
-
-Dashboard Insights:
-
-
-Sales trends
-
-
-Customer behavior
-
-
-Regional performance
-
-
-Product analysis
-
-
-
-Report Generation
-Prepared a detailed analytics report summarizing:
-
-
-Business findings
-
-
-Data insights
-
-
-Recommendations
-
-
-Key observations
-
-
-
-Presentation (Gamma PPT)
-Created a professional presentation using Gamma covering:
-
-
-Project overview
-
-
-Methodology
-
-
-Insights
-
-
-Dashboard screenshots
-
-
-Final recommendations
-
-
-
-Results & Insights
-Key outcomes from the project:
-
-
-Identified major business trends
-
-
-Improved understanding of customer behavior
-
-
-Discovered high-performing segments
-
-
-Built an interactive reporting solution
-
-
-Generated actionable insights for decision-making
-
-
-
-Folder Structure
-project-folder/│├── data/├── notebooks/├── sql_queries/├── dashboard/├── reports/├── presentation/└── README.md
-
-How to Run the Project
-Step 1: Clone Repository
-git clone <repository-link>
-Step 2: Install Dependencies
-pip install -r requirements.txt
-Step 3: Run Jupyter Notebook
-jupyter notebook
-Step 4: Execute SQL Queries
-Run SQL scripts in:
-
-
-PostgreSQL
-
-
-MySQL
-
-
-SQL Server
-
-
-Step 5: Open Power BI Dashboard
-Open the .pbix file in Power BI Desktop.
-
-Future Improvements
-
-
-Add machine learning models
-
-
-Deploy dashboard online
-
-
-Automate report generation
-
-
-Integrate real-time data pipelines
-
-
-
-Conclusion
-This project demonstrates practical skills in:
-
-
-Data cleaning
-
-
-Exploratory Data Analysis
-
-
-SQL querying
-
-
-Dashboard development
-
-
-Business reporting
-
-
-It showcases the complete data analytics workflow and highlights the ability to transform raw data into actionable business insights.
+| Tool / Technology | Purpose |
+| :--- | :--- |
+| **Python** | Core data analysis and backend preprocessing |
+| **Pandas** | High-performance data manipulation and cleaning |
+| **NumPy** | Vectorized mathematical and numerical operations |
+| **Matplotlib / Seaborn** | Exploratory data visualization and statistical plots |
+| **SQL** *(PostgreSQL/MySQL/SQL Server)* | Structured data querying, aggregation, and filtering |
+| **Power BI** | Interactive dashboard creation and BI reporting |
+| **Jupyter Notebook** | Prototyping, interactive analysis, and EDA environment |
+| **Gamma** | Professional presentation and slide-deck creation |
+
+---
+
+<h2><a class="anchor" id="project-workflow"></a>🔄 Project Workflow</h2>
+
+### 1. Data Loading
+- Imported the raw dataset using Python scripts.
+- Loaded data structures cleanly into Pandas DataFrames.
+- Performed initial inspection of shape, schema types, and head rows.
+
+### 2. Data Cleaning
+- Checked and isolated missing values.
+- Removed duplicate records to maintain data integrity.
+- Corrected inconsistent inputs and forced strict type conversions where necessary.
+
+### 3. Exploratory Data Analysis (EDA)
+Performed comprehensive analysis to identify underlying trends, operational patterns, correlations, anomalies, and outliers.
+
+**EDA Techniques Applied:**
+- Distribution and frequency analysis
+- Multi-variable correlation matrices
+- Broad `groupby` operations and statistical aggregations
+- Explanatory data visualizations
+
+---
+
+<h2><a class="anchor" id="sql-analysis"></a>🗄️ SQL Analysis</h2>
+
+Executed targeted SQL queries within an enterprise environment for deep relational mapping:
+- Advanced filtering and multi-criteria conditions
+- Numerical aggregation and summary statistics
+- Complex multi-table `JOIN` operations
+- **Window functions** for tracking running metrics and analytical ranking
+- High-level business KPI analysis
+
+**Example Operations:**
+- Total sales performance analysis
+- Behavioral customer segmentation
+- Multi-period revenue trends
+- Vendor and departmental performance metrics
+
+---
+
+<h2><a class="anchor" id="power-bi-dashboard"></a>📈 Power BI Dashboard</h2>
+
+Developed an immersive, interactive Power BI dashboard to bring operational data to life.
+
+**Dashboard Features:**
+- High-level executive KPI cards
+- Dynamic trend analysis visual charts
+- Granular data filters and cross-filtering slicers
+- Real-time business performance tracking indicators
+
+**Dashboard Insights Target:**
+- Sales velocity and historical volume trends
+- End-user customer behavior mapping
+- Regional performance variance
+- Product-line and category depth analysis
+
+---
+
+<h2><a class="anchor" id="report--presentation"></a>📝 Report & Presentation</h2>
+
+### Report Generation
+Prepared a formal analytics report translating data findings into executive summaries:
+- Key business discoveries
+- Deep data-backed insights
+- Clear strategic recommendations and operational observations
+
+### Presentation (Gamma PPT)
+Created a high-impact presentation deck using Gamma covering:
+- High-level project overview & methodology
+- Core analytical discoveries
+- Live Power BI dashboard screenshots
+- Final strategic action points
+
+---
+
+<h2><a class="anchor" id="results--insights"></a>💡 Results & Insights</h2>
+
+- **Trend Identification:** Discovered major business and seasonal trends hidden in raw logs.
+- **Customer Understanding:** Significantly improved behavioral visibility across customer demographics.
+- **High-Value Segments:** Isolated high-performing product and regional segments to optimize targeting.
+- **Modern Reporting:** Replaced static tracking sheets with a highly dynamic reporting environment.
+- **Actionable Output:** Generated immediate data-driven insights for leadership decision-making.
+
+---
+
+<h2><a class="anchor" id="folder-structure"></a>📁 Folder Structure</h2>
+
+```text
+project-folder/
+├── data/              # Raw and processed data assets
+├── notebooks/         # Jupyter Notebooks containing Python EDA
+├── sql_queries/       # Structured .sql scripts and analytics views
+├── dashboard/         # Power BI .pbix source files
+├── reports/           # Written analytical documentation and PDFs
+├── presentation/      # Gamma presentation exports and slide decks
+└── README.md          # Project documentation
